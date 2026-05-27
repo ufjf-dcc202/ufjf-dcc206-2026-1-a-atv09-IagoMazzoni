@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Card</title>
+
+    <script src="../components/user-card.js" defer></script>
+</head>
+<body>
+
+    <h1>Cartão de Perfil</h1>
+
+    <user-card>
+        <img
+            slot="photo"
+            src="https://i.pravatar.cc/300"
+            alt="Foto"
+        >
+
+        <span slot="name">João Silva</span>
+
+        <p slot="bio">
+            Desenvolvedor Front-end apaixonado por Web Components.
+        </p>
+    </user-card>
+
+</body>
+</html>

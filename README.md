@@ -1,0 +1,1 @@
+Projeto gerado por IA para fins de estudo
